@@ -1,0 +1,31 @@
+
+body {
+  font-family: sans-serif; 
+  background-color: #f4f7f9; 
+  margin: 0;
+  padding: 2rem; 
+}
+
+
+.App {
+  max-width: 800px; 
+  margin: 0 auto;
+  background-color: #ffffff; 
+  padding: 2rem; 
+  border-radius: 8px; 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+}
+
+
+h1, h2 {
+  border-bottom: 1px solid #eee; 
+  padding-bottom: 10px;
+}
+
+
+hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 2rem 0;
+}
+
